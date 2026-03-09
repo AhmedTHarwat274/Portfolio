@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Thawrat - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; background-color: #fcfcfc; }
+        .hero-gradient { color: transparent; background-clip: text; background-image: linear-gradient(to right, #2563eb, #9333ea); }
+        .dot-pattern { background-image: radial-gradient(#e5e7eb 1px, transparent 1px); background-size: 20px 20px; }
+        .project-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="text-slate-800">
+
+<nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="text-blue-600 font-bold text-lg">Ahmed Thawrat</div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
+            <a href="#about" class="hover:text-blue-600">About</a>
+            <a href="#experience" class="hover:text-blue-600">Experience</a>
+            <a href="#education" class="hover:text-blue-600">Education</a>
+            <a href="#skills" class="hover:text-blue-600">Skills</a>
+            <a href="#projects" class="hover:text-blue-600">Projects</a>
+            <a href="#contact" class="hover:text-blue-600">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<section class="pt-32 pb-20 px-6 dot-pattern min-h-screen flex flex-col items-center text-center">
+    <div class="relative mb-8">
+        <div class="w-40 h-40 rounded-full border-2 border-dashed border-blue-200 p-2">
+            <img src="me.jpeg" alt="Ahmed Thawrat" class="w-full h-full rounded-full object-cover shadow-lg">
+        </div>
+        <div class="absolute bottom-2 right-2 bg-white p-1 rounded-full shadow-md border border-gray-100">
+            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+        </div>
+    </div>
+
+    <div class="bg-blue-50 text-blue-600 px-4 py-1 rounded-full text-sm font-mono mb-6 border border-blue-100">
+        >_ Junior Software Engineer | Data Engineering Student
+    </div>
+
+    <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 mb-4 tracking-tight">
+        Building Data-Driven Foundations.<br>
+        <span class="hero-gradient">Designing User Solutions.</span>
+    </h1>
+
+    <p class="max-w-2xl text-gray-500 text-lg mb-10 leading-relaxed">
+        Computer Science student at Sadat City University. Passionate about Web Development, UI/UX Design, and Data Engineering. Eager to turn data into insights and designs into reality.
+    </p>
+
+    <div class="flex space-x-4">
+        <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">View Projects</a>
+        <a href="#contact" class="bg-white border border-gray-200 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">Contact Me</a>
+    </div>
+</section>
+
+<section id="about" class="py-20 px-6 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h2 class="text-3xl font-bold mb-6"><span class="text-blue-600">01.</span> About Me</h2>
+            <p class="text-gray-600 mb-6 leading-relaxed">
+                I am Ahmed Thawrat, a CS student at Sadat City University. I love exploring how technology bridges design and logic. Whether it's crafting a perfect UI/UX or engineering data pipelines, I strive for efficiency and elegance.
+            </p>
+            <h3 class="font-bold mb-4">Current Focus:</h3>
+            <ul class="space-y-2 text-gray-600">
+                <li class="flex items-center"><span class="text-blue-500 mr-2">▹</span> Data Engineering & Big Data (DEPI)</li>
+                <li class="flex items-center"><span class="text-blue-500 mr-2">▹</span> UI/UX Prototyping (Figma/Adobe XD)</li>
+                <li class="flex items-center"><span class="text-blue-500 mr-2">▹</span> Web Development (Frontend)</li>
+            </ul>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-50">
+            <h3 class="text-xl font-bold mb-6 text-slate-800">Core Expertise</h3>
+            <div class="space-y-6">
+                <div class="flex gap-4">
+                    <div class="bg-blue-50 p-3 rounded-lg h-fit text-blue-600"><i class="fas fa-database"></i></div>
+                    <div>
+                        <h4 class="font-bold">Data Engineering</h4>
+                        <p class="text-sm text-gray-500">Learning to build scalable data infrastructure with DEPI.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="bg-purple-50 p-3 rounded-lg h-fit text-purple-600"><i class="fas fa-pencil-ruler"></i></div>
+                    <div>
+                        <h4 class="font-bold">UI/UX Design</h4>
+                        <p class="text-sm text-gray-500">Experienced in creating intuitive and user-centered designs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="py-20 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold mb-12"><span class="text-blue-600">02.</span> Experience & Training</h2>
+    <div class="border-l-2 border-blue-100 ml-4 space-y-12">
+        <div class="relative pl-8">
+            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-blue-600 border-4 border-white"></div>
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="text-xl font-bold">Data Engineering Trainee</h3>
+                <span class="text-xs font-mono bg-blue-100 text-blue-700 px-2 py-1 rounded">Dec 2025 - Present</span>
+            </div>
+            <div class="text-blue-600 font-mono text-sm mb-4">Digital Egypt Pioneers Initiative (DEPI)</div>
+            <ul class="text-gray-600 text-sm space-y-2 list-disc ml-4">
+                <li>Intensive training focusing on data modeling, ETL processes, and big data technologies.</li>
+                <li>Building foundational skills in managing and processing large-scale datasets.</li>
+            </ul>
+        </div>
+        <div class="relative pl-8">
+            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-gray-300 border-4 border-white"></div>
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="text-xl font-bold">UI/UX Design Trainee</h3>
+                <span class="text-xs font-mono bg-gray-100 px-2 py-1 rounded">August 2025</span>
+            </div>
+            <div class="text-blue-600 font-mono text-sm mb-4">National Telecommunication Institute (NTI)</div>
+            <ul class="text-gray-600 text-sm space-y-2 list-disc ml-4">
+                <li>Completed a 120-hour program in User Experience and Interface design.</li>
+                <li>Hands-on experience with wireframing and user research.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="py-20 px-6 max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-12"><span class="text-blue-600">03.</span> Education</h2>
+    <div class="bg-white border border-gray-100 p-10 rounded-3xl shadow-sm">
+        <h3 class="text-2xl font-bold mb-2">Faculty of Computers and Information</h3>
+        <p class="text-gray-500 mb-6">University of Sadat City</p>
+        <div class="flex flex-wrap justify-center gap-2">
+            <span class="bg-gray-100 px-3 py-1 rounded text-xs font-medium">Computer Science</span>
+            <span class="bg-blue-50 text-blue-600 px-3 py-1 rounded text-xs font-medium">Student</span>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-12"><span class="text-blue-600">04.</span> Technical Skills</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-8 rounded-xl border border-gray-100">
+            <h3 class="font-bold mb-6 border-b pb-2">Core & Logic</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">C++</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">Python</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">SQL</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">OOP</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">Data Structures</span>
+            </div>
+        </div>
+        <div class="bg-white p-8 rounded-xl border border-gray-100">
+            <h3 class="font-bold mb-6 border-b pb-2">Web & Design</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">HTML</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">CSS</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">JavaScript</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">GitHub</span>
+                <span class="border border-gray-200 px-4 py-2 rounded-lg text-sm">UI/UX Design</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-12"><span class="text-blue-600">05.</span> Featured Projects</h2>
+    <div class="grid md:grid-cols-2 gap-10">
+        <div class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300">
+            <div class="h-64 overflow-hidden bg-gray-100">
+                <img src="Velora.png" alt="Veloura Perfume App" class="w-full h-full object-cover transition-transform duration-500">
+            </div>
+            <div class="p-8">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="font-bold text-2xl">Veloura Perfume App</h3>
+                    <span class="bg-purple-50 text-purple-600 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">UI/UX Design</span>
+                </div>
+                <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                    A modern design for a perfume-selling app, focusing on a luxurious user experience and a unique "design your own fragrance" feature. Attention has been paid to visual hierarchy and attractive colors.
+                </p>
+                <div class="flex gap-3">
+                    <span class="text-xs font-mono text-gray-400">#Figma</span>
+                    <span class="text-xs font-mono text-gray-400">#UserExperience</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300">
+            <div class="h-64 overflow-hidden bg-gray-100">
+                <img src="CRUDS.png" alt="Product Management System" class="w-full h-full object-cover transition-transform duration-500">
+            </div>
+            <div class="p-8">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="font-bold text-2xl">Product Management System</h3>
+                    <span class="bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Web Development</span>
+                </div>
+                <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                    CRUD is an integrated product management system that allows for the creation, viewing, updating, and deletion of data. It includes automatic cost and discount calculations with instant search functionality.
+                </p>
+                <div class="flex gap-3">
+                    <span class="text-xs font-mono text-gray-400">#JavaScript</span>
+                    <span class="text-xs font-mono text-gray-400">#Logic</span>
+                    <span class="text-xs font-mono text-gray-400">#Algorithms</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-32 px-6 text-center dot-pattern">
+    <span class="text-blue-600 font-mono text-sm">Connect With Me</span>
+    <h2 class="text-5xl font-extrabold my-6">Get In Touch</h2>
+    <p class="text-gray-500 max-w-lg mx-auto mb-10 leading-relaxed">
+        I'm open to discussing new opportunities, projects, or just chatting about technology!
+    </p>
+
+    <div class="flex justify-center space-x-6 mb-12">
+        <a href="mailto:at527934@email.com" title="Email" class="text-3xl text-gray-600 hover:text-blue-600 hover:scale-125 transition">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/AhmedTHarwat274" target="_blank" title="GitHub" class="text-3xl text-gray-600 hover:text-slate-900 hover:scale-125 transition">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ahmed-tharwat-27at/" target="_blank" title="LinkedIn" class="text-3xl text-gray-600 hover:text-blue-700 hover:scale-125 transition">
+            <i class="fab fa-linkedin"></i>
+        </a>
+    </div>
+
+    <a href="mailto:at527934@email.com" class="inline-block bg-blue-600 text-white px-10 py-3 rounded-xl font-bold hover:bg-blue-700 transition">
+        Say Hello
+    </a>
+</section>
+
+<footer class="py-10 text-center text-gray-400 text-xs font-mono">
+    &copy; 2026 Ahmed Thawrat. All rights reserved.
+</footer>
+
+</body>
+</html>
